@@ -2783,8 +2783,8 @@ packages:
     resolution: {integrity: sha512-u/O3vwbptzhMs3L1fQE82ZSLHQQfto5gyZzwteVIEyeaY5Fc7R4dapF/BvRoSYFeqfBk4m0V1Vafq5Pjv25wvA==}
     engines: {node: '>= 6'}
 
-  cssdb@8.12.1:
-    resolution: {integrity: sha512-PEs3M37NKHUDIyMHRv82LYKHudUhBSyDbK83yfZwtwxGauKuvE4Lvaf3e2IDu00PS91pX/QH37hEaTfZufFo5g==}
+  cssdb@8.12.2:
+    resolution: {integrity: sha512-XUrBdiwAUzaJ7NDD/ywmpA1sFC/rGaog9lz/H2BoxcLY6agvYT+VVXWBCDf/UO5Qd0BLm3YcPClv7BAf+aTWmA==}
 
   cssnano-preset-advanced@6.1.2:
     resolution: {integrity: sha512-Nhao7eD8ph2DoHolEzQs5CfRpiEP0xa1HBdnFZ82kvqdmbwVBUr2r1QuQ4t1pi+D1ZpqpcO4T+wy/7RxzJ/WPQ==}
@@ -2965,8 +2965,8 @@ packages:
   ee-first@1.1.1:
     resolution: {integrity: sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==}
 
-  electron-to-chromium@1.5.517:
-    resolution: {integrity: sha512-xLabu7/GolFWpERFLb/RNIVTAsOEmMfWHcCwFnv0I5yqs9O5FMpMxrmSiceqan+qmqLP9JxM9BLVB0TCzVGAqw==}
+  electron-to-chromium@1.5.518:
+    resolution: {integrity: sha512-cxFDu0L6zmUM+dcVmAk9AbxsRN6rMIoL93bldEG6dgoSWl1SCV/VfZP0eNT49pR0me3F5VsCMak6Ilwd33FlOg==}
 
   emoji-regex@8.0.0:
     resolution: {integrity: sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==}
@@ -4162,8 +4162,8 @@ packages:
     resolution: {integrity: sha512-Z3lTE9pLaJF47NyMhd4ww1yFTAP8YhYI8SleJiHzM46Fgpm5cnNzSl9XfzFNqbaz+VlJrIj3fXQ4DeN1Rjm6cw==}
     engines: {node: '>=18'}
 
-  node-releases@2.0.71:
-    resolution: {integrity: sha512-cStaBkGexA4a3nKGgUOEwSMTmRkRtj6KQGFAPpa/erYWTA72Hkc63mAP1pAC+TA96cdXdGbX5mKDojzdqRR1Kg==}
+  node-releases@2.0.72:
+    resolution: {integrity: sha512-DfKVDIpTT6idibqkOHHrgDpjY30KNm2NDr1i4pTFwDxkhS4C+9ydkx0IAV9WVMYc5kBtCsNTgTc2BXPcdRELDw==}
     engines: {node: '>=18'}
 
   normalize-path@3.0.0:
@@ -9096,8 +9096,8 @@ snapshots:
     dependencies:
       baseline-browser-mapping: 2.11.46
       caniuse-lite: 1.0.30001835
-      electron-to-chromium: 1.5.517
-      node-releases: 2.0.71
+      electron-to-chromium: 1.5.518
+      node-releases: 2.0.72
       update-browserslist-db: 1.4.1(browserslist@4.30.0)
 
   buffer-from@1.1.2: {}
@@ -9430,7 +9430,7 @@ snapshots:
 
   css-what@6.2.2: {}
 
-  cssdb@8.12.1: {}
+  cssdb@8.12.2: {}
 
   cssnano-preset-advanced@6.1.2(postcss@8.5.35):
     dependencies:
@@ -9631,7 +9631,7 @@ snapshots:
 
   ee-first@1.1.1: {}
 
-  electron-to-chromium@1.5.517: {}
+  electron-to-chromium@1.5.518: {}
 
   emoji-regex@8.0.0: {}
 
@@ -11125,7 +11125,7 @@ snapshots:
       emojilib: 2.4.0
       skin-tone: 2.0.0
 
-  node-releases@2.0.71: {}
+  node-releases@2.0.72: {}
 
   normalize-path@3.0.0: {}
 
@@ -11655,7 +11655,7 @@ snapshots:
       css-blank-pseudo: 7.0.1(postcss@8.5.35)
       css-has-pseudo: 7.0.3(postcss@8.5.35)
       css-prefers-color-scheme: 10.0.0(postcss@8.5.35)
-      cssdb: 8.12.1
+      cssdb: 8.12.2
       postcss: 8.5.35
       postcss-attribute-case-insensitive: 7.0.1(postcss@8.5.35)
       postcss-clamp: 4.1.0(postcss@8.5.35)
